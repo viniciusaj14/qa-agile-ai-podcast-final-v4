@@ -1,0 +1,26 @@
+# IDEs
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Áudio cru / caches
+*.aup
+*.aup3
+*.autosave
+*.rpp
+*.rpp-bak
+*.bak
+*.log
+
+# Exportações de áudio (permitimos apenas o final)
+*.wav
+*.mp3
+!audio/podcast-qa-agile-ai.wav
+
+# Build/Cache
+__pycache__/
+dist/
+build/
