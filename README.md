@@ -46,7 +46,7 @@ git branch -m main
 
 # 2) Identidade do Git (uma vez)
 git config --global user.name "Vinícius Alves"
-git config --global user.email "seu-email@exemplo.com"
+git config --global user.email "vinicius_alves@usp.br"
 
 # 3) Primeiro commit
 git add .
