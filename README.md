@@ -63,6 +63,6 @@ git remote add origin git@github.com:viniciusaj14/qa-agile-ai-podcast.git
 git push -u origin main
 ```
 
-## 🔖 Sugestão de Tópicos (Tags) do Repositório
+## 🔖 Tags desse Repositório
 `qa` `quality-assurance` `agile` `metodologias-ageis` `inteligencia-artificial` `podcast` `gherkin` `bdd` `rest-assured` `automation` `portifolio` `dio`
 
